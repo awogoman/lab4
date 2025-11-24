@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('partials/head.ejs') %>
+  <body style="
+  background-image: url('<%= bgImage %>');
+  background-size: cover;
+  background-position: center;
+">
+    <%- include('partials/header.ejs') %>
+
+   <main class="content">
+  <h2>WELCOME TO THE SOLAR SYSTEM</h2>
+  <p>Refresh the page for a new background image and description.</p>
+
+  <% if (apod) { %>
+    <h3 class="apod-title"><%= apod.title %></h3>
+    <p><%= apod.explanation %></p>
+  <% } %>
+</main>
+
+    <%- include('partials/footer.ejs') %>
+  </body>
+</html>

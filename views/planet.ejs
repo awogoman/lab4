@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('partials/head.ejs') %>
+  <body>
+    <%- include('partials/header.ejs') %>
+
+    <main class="content">
+      <h2><%= planet.name %></h2>
+
+      <% if (image) { %>
+       <img src="<%= image %>" alt="<%= planet.name %>" class="planet-img" />
+      <% } %>
+
+      <p><%= planet.description %></p>
+
+      <% if (planet.moons) { %>
+        <p><strong>Moons:</strong> <%= planet.moons %></p>
+      <% } %>
+    </main>
+
+    <%- include('partials/footer.ejs') %>
+  </body>
+</html>

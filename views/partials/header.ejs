@@ -1,0 +1,28 @@
+<!-- views/partials/header.ejs -->
+<header class="site-header">
+  <div class="logo-title">
+    <span class="logo-orbit">☄️</span>
+    <div>
+      <h1>Solar System</h1>
+      <p class="subtitle">Explore the planets of our solar system</p>
+    </div>
+  </div>
+
+  <nav class="main-nav">
+    <a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">
+      Home
+    </a>
+
+    <a href="/nasa" class="<%= currentPage === 'nasa' ? 'active' : '' %>">
+      NASA
+    </a>
+
+    <% planetNames.forEach(function(name) { 
+         const key = name.toLowerCase(); %>
+      <a href="/planet/<%= key %>"
+         class="<%= currentPage === key ? 'active' : '' %>">
+        <%= name %>
+      </a>
+    <% }) %>
+  </nav>
+</header>

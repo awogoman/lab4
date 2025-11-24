@@ -7,7 +7,7 @@ const PORT = 3000;
 // app.use(express.static("public"));
 
 app.get("/", (req, res) => {
-  res.send("Lab 4 running");
+  res.send("Lab 4 is running");
 });
 
 app.listen(PORT, () => {
